@@ -6,7 +6,24 @@
 
 ---
 
+## videos Explanation 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 ## 📌 Project Overview
+
 
 This project implements a production-quality AI assistant integrated directly into VS Code. It provides intelligent code generation, error detection, explanation, and chat — all running **100% locally** using open-source large language models via Ollama.
 
